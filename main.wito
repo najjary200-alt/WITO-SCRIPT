@@ -1,0 +1,22 @@
+
+note "WITO SCRIPT V2"
+
+var name = "WITO"
+var version = 2
+
+zen "WELCOME TO WITO"
+zen name
+zen version
+
+vek welcome
+    zen "FUNCTION SYSTEM ONLINE"
+end
+
+run welcome
+run welcome
+
+if version == 2
+    zen "WITO SCRIPT V2 ONLINE"
+else
+    zen "VERSION ERROR"
+end
